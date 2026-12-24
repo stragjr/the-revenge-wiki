@@ -1,0 +1,46 @@
+/* Design system for The Revenge Wiki. Change the --rv-* values to re-theme. */
+:root {
+  --rv-bg: #101116;
+  --rv-bg-2: #181a23;
+  --rv-card: #20232f;
+  --rv-accent: #9b5cff;
+  --rv-accent-2: #6c8cff;
+  --rv-danger: #e34d59;
+  --rv-text: #f4f4f7;
+  --rv-text-2: #a4a6b3;
+  --rv-border: #313546;
+}
+html[data-theme='dark'] {
+  --ifm-color-primary: #9b5cff;
+  --ifm-color-primary-dark: #8a41ff;
+  --ifm-color-primary-darker: #8133ff;
+  --ifm-color-primary-darkest: #6300fa;
+  --ifm-color-primary-light: #ac77ff;
+  --ifm-color-primary-lighter: #b585ff;
+  --ifm-color-primary-lightest: #ceafff;
+  --ifm-background-color: var(--rv-bg);
+  --ifm-background-surface-color: var(--rv-bg-2);
+  --ifm-navbar-background-color: var(--rv-bg-2);
+  --ifm-footer-background-color: #0b0c10;
+  --ifm-card-background-color: var(--rv-card);
+  --ifm-font-color-base: var(--rv-text);
+  --ifm-toc-border-color: var(--rv-border);
+  --ifm-table-border-color: var(--rv-border);
+  --ifm-global-radius: 3px;
+  --ifm-link-color: #b08aff;
+}
+.button--primary { --ifm-button-color: #101116; font-weight: 800; box-shadow: 4px 4px 0 rgb(0 0 0 / 50%); }
+.button--primary:hover { --ifm-button-color: #101116; }
+.navbar { border-bottom: 2px solid var(--rv-accent); }
+.navbar__title { text-transform: uppercase; letter-spacing: 0.08em; }
+.navbar__logo { image-rendering: pixelated; }
+.footer.footer--dark { --ifm-footer-background-color: #0b0c10; background: #0b0c10; }
+.footer { border-top: 2px solid var(--rv-danger); }
+.footer__title { text-transform: uppercase; letter-spacing: 0.1em; }
+.theme-doc-sidebar-container { background: var(--rv-bg-2); }
+.theme-doc-markdown h1 { text-transform: uppercase; letter-spacing: 0.03em; }
+.theme-doc-markdown h2 { border-bottom: 1px solid var(--rv-border); padding-bottom: 0.4rem; }
+@media (min-width: 997px) { .theme-doc-markdown table { display: table; width: 100%; } }
+.theme-doc-markdown code { overflow-wrap: anywhere; }
+.theme-doc-markdown th { background: var(--rv-card); }
+:focus-visible { outline: 2px solid var(--rv-accent-2); outline-offset: 2px; }
