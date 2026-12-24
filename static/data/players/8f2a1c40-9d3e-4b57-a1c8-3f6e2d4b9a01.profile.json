@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "source": "revengeSync",
+  "managedBy": "Approved in RevengeSync. Do not edit by hand.",
+  "uuid": "8f2a1c40-9d3e-4b57-a1c8-3f6e2d4b9a01",
+  "username": "RevengeTest",
+  "approvedAt": "2026-12-24T23:59:39.908Z",
+  "profile": {
+    "biography": "Test profile created from RevengeSync to preview the publishing workflow before real player data goes live. Edit or delete it once you have seen how a published profile looks.",
+    "faction": "The Revenge (test)",
+    "alliances": [
+      "Test Ally"
+    ],
+    "rivals": [
+      "Test Rival"
+    ],
+    "combatSpecialty": "Crystal PvP (test)",
+    "history": "Created as a publishing dry run. Replace with real faction history."
+  }
+}
