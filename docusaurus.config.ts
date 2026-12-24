@@ -23,7 +23,7 @@ const config: Config = {
   onBrokenAnchors: 'throw',
   markdown: {hooks: {onBrokenMarkdownLinks: 'throw'}},
   i18n: {defaultLocale: 'en', locales: ['en']},
-  customFields: {wikiVersion: '1.1', repoUrl},
+  customFields: {wikiVersion: '1.2', repoUrl},
 
   themes: [
     [
@@ -84,7 +84,7 @@ const config: Config = {
         {
           title: 'Paradox SMP',
           items: [
-            {label: 'Wiki Version 1.1', to: '/wiki'},
+            {label: 'Wiki Version 1.2', to: '/wiki'},
             {label: 'GitHub Repository', href: repoUrl},
           ],
         },

@@ -20,8 +20,9 @@ Locally the site is served under `/the-revenge-wiki/`.
 ```text
 docs/                 articles, one folder per sidebar category
 docs/_templates/      starting points for new pages (not published)
+src/data/             member details and skins
 src/pages/            homepage
-src/components/       ArticleMeta and PixelIcon
+src/components/       member pages, 3D viewer and shared pieces
 src/css/custom.css    colours and theme variables
 static/img/           logo and article images
 sidebars.ts           sidebar order

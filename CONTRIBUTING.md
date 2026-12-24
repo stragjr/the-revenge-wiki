@@ -35,6 +35,20 @@ Add `to` only if a weapon article exists.
 **Replace a profile image:** put a PNG in `static/img/members/`, then set
 `profileImage: 'img/members/<name>.png'` on that member.
 
+## Minecraft skins
+
+Each profile has a 3D viewer. Skins are set in `src/data/skins.ts`.
+
+1. Get the member's skin PNG (64×64, or 64×32 for old skins) with their permission.
+2. Save it as `static/img/skins/<name>.png`.
+3. Set `skinUrl: 'img/skins/<name>.png'` for that member.
+4. Add `model: 'slim'` or `model: 'default'` if the arms look wrong.
+
+An empty `skinUrl` shows a placeholder. Local files are best: a web address only works if that server allows cross-site loading.
+The key in `memberSkins` must match the member's `username`. New members without an entry get the placeholder.
+
+`profileImage` in `members.ts` is separate: it is the flat picture on the directory card.
+
 ## Add images
 
 Put your own or properly licensed images in `static/img/wiki/`, then reference them with

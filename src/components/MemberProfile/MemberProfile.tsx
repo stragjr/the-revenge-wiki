@@ -1,8 +1,9 @@
 import type {ReactNode} from 'react';
 import Link from '@docusaurus/Link';
 import Heading from '@theme/Heading';
-import Portrait from '@site/src/components/MemberCard/Portrait';
+import MinecraftSkinViewer from '@site/src/components/MinecraftSkinViewer/MinecraftSkinViewer';
 import {members, type Link as ArticleLink} from '@site/src/data/members';
+import {memberSkins} from '@site/src/data/skins';
 import styles from './MemberProfile.module.css';
 
 const EMPTY = <p className={styles.empty}>Not yet documented.</p>;
@@ -19,15 +20,16 @@ export default function MemberProfile({slug}: {slug: string}): ReactNode {
   return (
     <>
       <header className={styles.header}>
-        <Portrait member={m} />
-        <div>
+        <MinecraftSkinViewer key={m.slug} username={m.username} skin={memberSkins[m.username]} />
+        <div className={styles.info}>
           <Heading as="h1" className={styles.name}>{m.username}</Heading>
           <p className={styles.chips}>
             <span className={styles.role}>{m.role}</span>
             {m.extraRole && <span>{m.extraRole}</span>}
             <span>{m.status}</span>
           </p>
-          <p>{m.description}</p>
+          <Heading as="h2" id="biography">Biography</Heading>
+          <p>{m.biography}</p>
         </div>
       </header>
 
@@ -72,9 +74,6 @@ export default function MemberProfile({slug}: {slug: string}): ReactNode {
       {m.achievements.some((a) => a.reported) && (
         <p className={styles.empty}>Owner-reported figures have not been independently verified.</p>
       )}
-
-      <Heading as="h2" id="biography">Biography</Heading>
-      <p>{m.biography}</p>
 
       <Heading as="h2" id="related">Related articles</Heading>
       <Links links={[...m.related, {label: 'Members directory', to: '/wiki/members'}]} />
