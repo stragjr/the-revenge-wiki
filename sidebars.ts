@@ -1,4 +1,5 @@
 import type {SidebarsConfig} from '@docusaurus/plugin-content-docs';
+import {members} from './src/data/members';
 
 // To add an article: create the Markdown file, then list its id (path without .md) here.
 const category = (label: string, items: string[]) => ({
@@ -14,7 +15,10 @@ const sidebars: SidebarsConfig = {
     category('Faction', [
       'faction/leadership', 'faction/structure', 'faction/history', 'faction/alliances-and-rivalries',
     ]),
-    category('Members', ['members/iampeakmc', 'members/kujo-alisa', 'members/wangatang']),
+    {
+      ...category('Members', members.map((m) => `members/${m.slug}`)),
+      link: {type: 'doc' as const, id: 'members/index'},
+    },
     category('PvP Combat', [
       'combat/orbital-lancing', 'combat/wind-burst-macing', 'combat/mace-pvp', 'combat/general-techniques',
     ]),

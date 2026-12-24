@@ -1,21 +1,10 @@
 ---
 title: "Kujo_Alisa"
 description: "Co-leader of The Revenge and Mace PvP specialist."
+hide_title: true
+hide_table_of_contents: true
 ---
 
-Co-leader of The Revenge and Mace PvP specialist.
+import MemberProfile from '@site/src/components/MemberProfile/MemberProfile';
 
-<ArticleMeta category="Member" status="owner" />
-
-## Role
-
-Co-leader. Currently temporarily away.
-
-## Combat
-
-Speciality: [Mace PvP](../combat/mace-pvp.md).
-
-## Related articles
-
-- [Mace PvP](../combat/mace-pvp.md)
-- [Leadership](../faction/leadership.md)
+<MemberProfile slug="kujo-alisa" />

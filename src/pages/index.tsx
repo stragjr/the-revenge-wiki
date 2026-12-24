@@ -7,7 +7,7 @@ import styles from './index.module.css';
 
 const SECTIONS: {icon: IconName; title: string; text: string; to: string}[] = [
   {icon: 'crown', title: 'Faction & Leadership', text: 'Who we are and who leads us.', to: '/wiki/faction/leadership'},
-  {icon: 'members', title: 'Members', text: 'The roster of The Revenge.', to: '/wiki/members/iampeakmc'},
+  {icon: 'members', title: 'Members', text: 'The roster of The Revenge.', to: '/wiki/members'},
   {icon: 'sword', title: 'PvP Combat Styles', text: 'The techniques we fight with.', to: '/wiki/combat/orbital-lancing'},
   {icon: 'mace', title: 'Legendary Weapons', text: 'The arsenal and its stories.', to: '/wiki/weapons/legendary-arsenal'},
   {icon: 'circuit', title: 'Technology', text: 'The systems behind the faction.', to: '/wiki/technology/orbitalstrikes'},

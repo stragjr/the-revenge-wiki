@@ -18,7 +18,7 @@ Kebab Stick is a Netherite Spear with maximum desirable enchantments, used in [O
 | Players | 5 |
 | Endermen | Approximately 150 |
 
-:::warning[Player-reported]
+:::warning[Owner-reported]
 These figures have not been independently verified.
 :::
 

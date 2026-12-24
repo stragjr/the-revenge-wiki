@@ -15,6 +15,26 @@ Publish confirmed facts only. Mark anything else as **Information pending**.
 Open the file in `docs/` (or use **Edit this page** on the site), change it and commit.
 If you work on a branch and open a pull request, the workflow checks the build before merging.
 
+## Members
+
+All member information is in `src/data/members.ts`. The directory, profiles and sidebar read from it.
+
+**Add a member**
+
+1. Add an entry to the `members` list in `src/data/members.ts`. Use empty lists for unknown details.
+2. Copy `docs/members/wangatang.md` to `docs/members/<slug>.md`, and change the title, description and `slug`.
+
+**Change a role or status:** edit `role`, `extraRole`, `leadership` or `status`.
+Also update `docs/faction/leadership.md` and `docs/faction/structure.md`.
+
+**Add a weapon:** add an item to `weapons`, for example `{type: 'Bow', name: 'My Bow', enchantments: 'Power V'}`.
+Add `to` only if a weapon article exists.
+
+**Change combat specialities:** edit `combatSpecialities`. The first one is shown as primary.
+
+**Replace a profile image:** put a PNG in `static/img/members/`, then set
+`profileImage: 'img/members/<name>.png'` on that member.
+
 ## Add images
 
 Put your own or properly licensed images in `static/img/wiki/`, then reference them with

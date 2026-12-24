@@ -23,7 +23,7 @@ const config: Config = {
   onBrokenAnchors: 'throw',
   markdown: {hooks: {onBrokenMarkdownLinks: 'throw'}},
   i18n: {defaultLocale: 'en', locales: ['en']},
-  customFields: {wikiVersion: '1.0', repoUrl},
+  customFields: {wikiVersion: '1.1', repoUrl},
 
   themes: [
     [
@@ -54,7 +54,7 @@ const config: Config = {
       logo: {alt: 'The Revenge crest', src: 'img/logo.svg'},
       items: [
         {to: '/wiki', label: 'Wiki Explorer', position: 'left', activeBaseRegex: '/wiki/?$'},
-        {to: '/wiki/members/iampeakmc', label: 'Members', position: 'left'},
+        {to: '/wiki/members', label: 'Members', position: 'left'},
         {to: '/wiki/combat/orbital-lancing', label: 'Combat', position: 'left'},
         {to: '/wiki/weapons/legendary-arsenal', label: 'Weapons', position: 'left'},
         {to: '/wiki/technology/orbitalstrikes', label: 'Technology', position: 'left'},
@@ -69,7 +69,7 @@ const config: Config = {
           title: 'The Revenge',
           items: [
             {label: 'Faction & Leadership', to: '/wiki/faction/leadership'},
-            {label: 'Members', to: '/wiki/members/iampeakmc'},
+            {label: 'Members', to: '/wiki/members'},
             {label: 'Faction History', to: '/wiki/faction/history'},
           ],
         },
@@ -84,7 +84,7 @@ const config: Config = {
         {
           title: 'Paradox SMP',
           items: [
-            {label: 'Wiki Version 1.0', to: '/wiki'},
+            {label: 'Wiki Version 1.1', to: '/wiki'},
             {label: 'GitHub Repository', href: repoUrl},
           ],
         },

@@ -7,6 +7,10 @@ Changes to this wiki.
 
 <ArticleMeta category="Reference" status="owner" />
 
+## Version 1.1
+
+- Added a members directory and new member profiles.
+
 ## Version 1.0
 
 - First release: faction, member, combat, weapon, technology and reference articles.

@@ -5,7 +5,7 @@ type Status = 'owner' | 'reported' | 'pending';
 
 const STATUS: Record<Status, string> = {
   owner: 'Provided by the faction owner',
-  reported: 'Includes player-reported figures',
+  reported: 'Includes owner-reported figures',
   pending: 'Information pending',
 };
 
