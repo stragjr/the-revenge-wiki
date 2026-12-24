@@ -51,6 +51,7 @@ export const members: Member[] = [
   {
     username: 'iampeakmc',
     slug: 'iampeakmc',
+    profileImage: 'img/members/iampeakmc.png',
     role: 'Faction Leader',
     extraRole: 'Paradox SMP Server Owner',
     leadership: true,
@@ -82,6 +83,7 @@ export const members: Member[] = [
   {
     username: 'Kujo_Alisa',
     slug: 'kujo-alisa',
+    profileImage: 'img/members/kujo-alisa.png',
     role: 'Co-leader',
     leadership: true,
     status: 'Temporarily away',
@@ -97,6 +99,7 @@ export const members: Member[] = [
   {
     username: 'wangatang_',
     slug: 'wangatang',
+    profileImage: 'img/members/wangatang.png',
     role: 'Second-in-command',
     leadership: true,
     status: 'Current member',

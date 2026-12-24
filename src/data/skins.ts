@@ -8,7 +8,7 @@ export interface MemberSkin {
 }
 
 export const memberSkins: Record<string, MemberSkin> = {
-  iampeakmc: {skinUrl: ''},
-  Kujo_Alisa: {skinUrl: ''},
-  wangatang_: {skinUrl: ''},
+  iampeakmc: {skinUrl: 'img/skins/iampeakmc.png', model: 'slim'},
+  Kujo_Alisa: {skinUrl: 'img/skins/kujo-alisa.png', model: 'slim'},
+  wangatang_: {skinUrl: 'img/skins/wangatang.png', model: 'default'},
 };
