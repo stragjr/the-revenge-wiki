@@ -16,7 +16,10 @@ const sidebars: SidebarsConfig = {
       'faction/leadership', 'faction/structure', 'faction/history', 'faction/alliances-and-rivalries',
     ]),
     {
-      ...category('Members', members.map((m) => `members/${m.slug}`)),
+      ...category('Members', [
+      ...members.map((m) => `members/${m.slug}`),
+      'members/Vodey',
+    ]),
       link: {type: 'doc' as const, id: 'members/index'},
     },
     category('PvP Combat', [
